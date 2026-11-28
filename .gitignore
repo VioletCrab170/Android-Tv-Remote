@@ -1,0 +1,21 @@
+# Gradle / build output
+.gradle/
+build/
+.kotlin/
+.cxx/
+captures/
+*.apk
+*.aab
+output-metadata.json
+
+# Machine-specific
+local.properties
+.idea/
+*.iml
+.DS_Store
+Thumbs.db
+
+# Signing secrets: never commit these
+keystore.properties
+*.jks
+*.keystore
